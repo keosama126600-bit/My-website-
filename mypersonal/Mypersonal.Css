@@ -1,0 +1,175 @@
+header{
+    text-align: center;
+    color: #AAA1B0;
+     background: rgba(48, 32, 68, 0.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(150, 120, 175, 0.16);
+    box-shadow: 0 8px 32px rgb(0, 0, 0, 0.35);
+    border-radius: 16px;
+    margin: 0 100px 80px 100px;
+    font-weight:800;
+}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+/* Main Font */
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    padding: 20px;
+    margin: 30px ;
+    border: 16px;
+   background-image: url("../mypersonal/purple-4.jpg");
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+    background-color: #160D24;
+    color: #AAA1B0;
+}
+   
+main{
+
+}
+/* Headings */
+
+
+/* Main Title */
+h1 {
+    font-size: 52px;
+    letter-spacing: 5px;
+}
+
+/* Section Titles */
+h2 {
+    font-size: 31px;
+    letter-spacing: 1px;
+}
+
+/* Paragraphs */
+p {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    line-height: 1.9;
+    letter-spacing: 0.3px;
+}
+
+/* Small Captions */
+small {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+section{
+    max-width: 80%;
+    width: 800px;
+   
+   
+    margin:0 500px 50px 0 ;
+   background-color: #302044;
+    border: solid grey ;
+    padding: 60px;
+    background: rgba(48, 32, 68, 0.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(150, 120, 175, 0.16);
+    box-shadow: 0 8px 32px rgb(0, 0, 0, 0.35);
+    border-radius: 16px;
+}
+.left{
+    margin: 0 0 50px 500px ;
+
+}
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif; 
+    font-style: italic;
+    color: #9c7dc3;
+    font-weight: bolder;
+    
+}
+section {
+    position: relative;
+    isolation: isolate;
+}
+
+section::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    padding: 2px;
+
+    background: conic-gradient(
+        from var(--angle),
+        transparent,
+        #8b5cf6,
+        #d8b4fe,
+        transparent 40%
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    animation: borderRotate 4s linear infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes borderRotate {
+    to {
+        --angle: 360deg;
+    }
+}
+header{
+    position: relative;
+    isolation: isolate;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    padding: 2px;
+
+    background: conic-gradient(
+        from var(--angle),
+        transparent,
+        #8b5cf6,
+        #d8b4fe,
+        transparent 40%
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    animation: borderRotate 4s linear infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes borderRotate {
+    to {
+        --angle: 360deg;
+    }
+}
